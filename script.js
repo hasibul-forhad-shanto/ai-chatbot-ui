@@ -1,0 +1,1 @@
+function send(){let v=document.getElementById('m').value.toLowerCase();let r=v.includes('hello')?'Hello! How can I help you?':v.includes('price')?'Our service starts at $49.':v.includes('help')?'Sure! Tell me your problem.':'Interesting! Tell me more.';document.getElementById('chat').innerHTML+=`<p><b>You:</b> ${v}</p><p><b>Bot:</b> ${r}</p>`}
